@@ -1,0 +1,37 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Earlier interface prototypes retained locally
+/app.py
+/app_initial.py
+/app_refonte_v3.py
+/engine_before_v7_1.py
+
+# Local audit outputs and user-provided test documents
+/audit_results.json
+/audit_synthesis.txt
+/test_documents/
+/Rapport_Audit_Documentaire_RGPD.pdf
+
+# Keep only the resources used by the current application
+/backups/*
+!/backups/audit_config.json
+!/backups/audit_contexts.pkl
+!/backups/cnil_exclusions.json
+!/backups/embeddings.npy
+!/backups/faiss_index.bin
+!/backups/legal_corpus.pkl
+!/backups/tfidf.pkl
+
+# Publish the reviewed report and its interface captures only
+/reports/*
+!/reports/rapport_rgpd_audit_assistant_final.pdf
+!/reports/screenshots/
+/reports/screenshots/*
+!/reports/screenshots/*.png

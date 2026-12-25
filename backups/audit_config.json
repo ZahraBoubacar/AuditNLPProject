@@ -1,0 +1,62 @@
+{
+    "AUDIT_QUESTIONS": {
+        "personal_data": "Quelles catégories de données personnelles sont collectées et sont-elles clairement identifiées ?",
+        "purposes": "Les finalités du traitement sont-elles clairement définies, explicites et légitimes ?",
+        "legal_basis": "Chaque traitement dispose-t-il d'une base légale appropriée conformément à l'article 6 du RGPD ?",
+        "recipients": "Les destinataires ou catégories de destinataires des données personnelles sont-ils clairement indiqués ?",
+        "retention": "Les durées de conservation des données personnelles ou les critères permettant de les déterminer sont-ils précisés ?",
+        "user_rights": "Les droits des personnes concernées et les modalités de leur exercice sont-ils correctement présentés ?",
+        "security": "La politique de confidentialité fournit-elle des informations sur les mesures de sécurité et de protection des données ?"
+    },
+    "AUDIT_ARTICLE_MAP": {
+        "personal_data": [
+            4,
+            5,
+            12,
+            13,
+            14
+        ],
+        "purposes": [
+            5,
+            6
+        ],
+        "legal_basis": [
+            6,
+            9,
+            10
+        ],
+        "recipients": [
+            13,
+            14,
+            28,
+            29,
+            44
+        ],
+        "retention": [
+            5,
+            13,
+            14
+        ],
+        "user_rights": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+        ],
+        "security": [
+            5,
+            24,
+            25,
+            32,
+            33,
+            34
+        ]
+    }
+}

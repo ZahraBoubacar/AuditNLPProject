@@ -1,0 +1,27 @@
+{
+    "personal_data": [
+        "CNIL_TRANSPARENCE_8",
+        "CNIL_PRINCIPES_RGPD_1",
+        "CNIL_TRANSPARENCE_7",
+        "CNIL_TRANSPARENCE_1"
+    ],
+    "purposes": [
+        "CNIL_PRINCIPES_RGPD_1",
+        "CNIL_TRANSPARENCE_8"
+    ],
+    "legal_basis": [],
+    "recipients": [
+        "CNIL_TRANSPARENCE_1",
+        "CNIL_TRANSPARENCE_4"
+    ],
+    "retention": [
+        "CNIL_TRANSPARENCE_2",
+        "CNIL_PRINCIPES_RGPD_1",
+        "CNIL_TRANSPARENCE_8"
+    ],
+    "user_rights": [],
+    "security": [
+        "CNIL_PRINCIPES_RGPD_1",
+        "CNIL_PRINCIPES_RGPD_3"
+    ]
+}
